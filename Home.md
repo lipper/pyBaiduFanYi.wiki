@@ -1,14 +1,33 @@
 Welcome to the pyBaiduFanYi wiki!
+
+
+
 [Target]
+
 Web access Baidu Fanyi through api, write by Python 2.7.9 |Anaconda 2.2.0 (64-bit)
+
+
+
 [Content or plan]
+
 1. Full utf-8 codec
+
 2. BaiduFanyi api accessing
+
 3. log4py
+
 4. python accesses local file database: sqlite
+
+
+
 [Q & A]
+
 1. Get baidufanyi api helper document
+
 http://api.fanyi.baidu.com/api/trans/product/index
+
+
+
 <div class="main cf">
 <div class="left-wrap" id="leftWrap">
 <div class="left-title">API接入文档</div>
